@@ -48,7 +48,7 @@ For the Places service to work within your app and within the Mobile SDK, you ha
 You define some points of interest in the Places service.
 
 1. In the Data Collection UI, select **[!UICONTROL Places]**.
-1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg).
+1. Select ![More](/help/assets/icons/MoreSmallList.svg).
 1. From the context menu, select **[!UICONTROL Manage Libraries]**.
    ![Manage libraries](assets/places-manage-libraries.png){zoomable="yes"} 
 1. In the **[!UICONTROL Manage Libraries]** dialog, select **[!UICONTROL New]**.
@@ -65,7 +65,7 @@ You define some points of interest in the Places service.
 1. In the **[!UICONTROL Import Places]** dialog, drag and drop the extracted `luma_pois.csv` file on to **[!UICONTROL Choose CSV File - Drag and Drop your File]**. You should see **[!UICONTROL Validation Success]** - **[!UICONTROL Successfully validated the CSV file]**.
 1. Select **[!UICONTROL Begin Import]**. You should see **[!UICONTROL Success]** - **[!UICONTROL Successfully added 6 new POIs]**.
 1. Select **[!UICONTROL Done]**.
-1. In **[!UICONTROL POI Management]**, you should see that six new Luma stores are added to the list. You can toggle between ![List](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ViewList_18_N.svg) list and ![Map](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MapView_18_N.svg) map view.
+1. In **[!UICONTROL POI Management]**, you should see that six new Luma stores are added to the list. You can toggle between ![List](/help/assets/icons/ViewList.svg) list and ![Map](/help/assets/icons/MapView.svg) map view.
    ![Places list](assets/places-list.png){zoomable="yes"}. 
 
 
@@ -139,11 +139,11 @@ Next, you are going to define rules to work with these data elements.
 1. In your tag property, select **[!UICONTROL Rules]** from the left rail.
 1. Select **[!UICONTROL Add Rule]**.
 1. In the **[!UICONTROL Create Rule]** screen, enter a name for the rule, for example `POI - Entry`.
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) underneath **[!UICONTROL EVENTS]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) underneath **[!UICONTROL EVENTS]**.
    1. Select **[!UICONTROL Places]** from the **[!UICONTROL Extension]** list and select **[!UICONTROL Enter POI]** from the **[!UICONTROL Event Type]** list.
    1. Select **[!UICONTROL Keep Changes]**.
       ![Tag event](assets/tags-event-mobile-core.png). 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) underneath **[!UICONTROL ACTIONS]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) underneath **[!UICONTROL ACTIONS]**.
    1. Select **[!UICONTROL Mobile Core]** from the **[!UICONTROL Extension]** list, select **[!UICONTROL Attach Data]** from **[!UICONTROL Action Type]** the list. This action attaches payload data.
    1. In the **[!UICONTROL JSON Payload]**, paste the following payload:
 
@@ -169,12 +169,12 @@ Next, you are going to define rules to work with these data elements.
         }
         ```
 
-       You can also insert `{%% ... %%}` data element placeholder values in the JSON by selecting the ![Data](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Data_18_N.svg). A popup dialog allows you to pick any data element you created.
+       You can also insert `{%% ... %%}` data element placeholder values in the JSON by selecting the ![Data](/help/assets/icons/Data.svg). A popup dialog allows you to pick any data element you created.
 
    1. Select **[!UICONTROL Keep Changes]**.
         ![Tags action](assets/tags-action-mobile-core.png){zoomable="yes"}
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to the **[!UICONTROL Mobile Core - Attach Data]** action.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) next to the **[!UICONTROL Mobile Core - Attach Data]** action.
    1. Select **[!UICONTROL Adobe Experience Platform Edge Network]** from the **[!UICONTROL Extension]** list and select **[!UICONTROL Forward event to Edge Network]**. This action ensures that the event and additional payload data are forwarded to Platform Edge Network.
    1. Select **[!UICONTROL Keep Changes]**.
 
@@ -185,10 +185,10 @@ Next, you are going to define rules to work with these data elements.
 Let's create another rule
 
 1. In the **[!UICONTROL Create Rule]** screen, enter a name for the rule, for example `POI - Exit`.
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) underneath **[!UICONTROL EVENTS]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) underneath **[!UICONTROL EVENTS]**.
    1. Select **[!UICONTROL Places]** from the **[!UICONTROL Extension]** list and select **[!UICONTROL Exit POI]** from the **[!UICONTROL Event Type]** list.
    1. Select **[!UICONTROL Keep Changes]**. 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) underneath **[!UICONTROL ACTIONS]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) underneath **[!UICONTROL ACTIONS]**.
    1. Select **[!UICONTROL Mobile Core]** from **[!UICONTROL Extension]** list, select **[!UICONTROL Attach Data]** from **[!UICONTROL Action Type]** list.
    1. In the **[!UICONTROL JSON Payload]**, paste the following payload:
 
@@ -216,7 +216,7 @@ Let's create another rule
 
    1. Select **[!UICONTROL Keep Changes]**.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to the **[!UICONTROL Mobile Core - Attach Data]** action.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) next to the **[!UICONTROL Mobile Core - Attach Data]** action.
    1. Select **[!UICONTROL Adobe Experience Platform Edge Network]** from the **[!UICONTROL Extension]** list and select **[!UICONTROL Forward event to Edge Network]**.
    1. Select **[!UICONTROL Keep Changes]**.
 
@@ -239,13 +239,13 @@ To ensure all changes in your tag are published
 To validate your setup in Assurance:
 
 1. Go to the Assurance UI.
-1. If not already available in the left rail, select **[!UICONTROL Configure]** in left rail and select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Events]** and **[!UICONTROL Map & Simulate]** underneath **[!UICONTROL PLACES SERVICE]**.
+1. If not already available in the left rail, select **[!UICONTROL Configure]** in left rail and select ![Add]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Events]** and **[!UICONTROL Map & Simulate]** underneath **[!UICONTROL PLACES SERVICE]**.
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Map & Simulate]** in the left rail.
 1. Move the map to a location of one of your POIs.
-1. Select ![Gear](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Gears_18_N.svg) Simulate Load POIs. Your POI is identified using a circle and pin.
+1. Select ![Gear](/help/assets/icons/Gear.svg) **[!UICONTROL Simulate Load POIs]**. Your POI is identified using a circle and pin.
 1. Select your POI.
-1. From the popup, select ![Gear](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Gears_18_N.svg) **[!UICONTROL Simulate Entry Event]**.
+1. From the popup, select ![Gear](/help/assets/icons/Gear.svg) **[!UICONTROL Simulate Entry Event]**.
    
    ![Simulate Entry Event](assets/places-simulate.png){zoomable="yes"}
 

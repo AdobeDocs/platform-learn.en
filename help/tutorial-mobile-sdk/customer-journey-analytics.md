@@ -49,7 +49,7 @@ The sequence is intentional. Connections use datasets, and data views use connec
 
 A connection in Customer Journey Analytics defines the datasets (and the data within these datasets) from Experience Platform that you want to use for reporting and analysis.
 
-1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) menu in the top right.
+1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](/help/assets/icons/Apps.svg) menu in the top right.
 
 1. Select **[!UICONTROL Connections]** from the top menu bar.
 
@@ -109,7 +109,7 @@ To view the status of your connection:
    
 In the **[!UICONTROL Connections]** > **[!UICONTROL Luma App - AEP Mobile SDK Tutorial Connection]**, you see:
    
-1. Information on total records added, records skipped, and records deleted. Ensure you select **[!UICONTROL All datasets]** and select an appropriate time period to view details about your connection. You can use ![Calendar](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Calendar_18_N.svg) to open a dialog to select the time period.
+1. Information on total records added, records skipped, and records deleted. Ensure you select **[!UICONTROL All datasets]** and select an appropriate time period to view details about your connection. You can use ![Calendar](/help/assets/icons/Calendar.svg) to open a dialog to select the time period.
 1. Information for individual datasets on records added, records skipped, records deleted, and more.
 
    ![CJA Connections 6](assets/cja-connections-6.png){zoomable="yes"}
@@ -126,7 +126,7 @@ A data view in Customer Journey Analytics offers enormous flexibility in properl
 
 To create your data view:
 
-1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) menu in the top right.
+1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](/help/assets/icons/Apps.svg) menu in the top right.
 
 1. Select **[!UICONTROL Data views]** from the top menu bar.
 1. Select **[!UICONTROL Create new data view]**.
@@ -142,11 +142,11 @@ To create your data view:
 
    1. Find the schema field:
 
-      - search for the component using the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) ***[!UICONTROL Search schema fields]*** search field. For example, `productListAdd`, or
+      - search for the component using the ![Search](/help/assets/icons/Search.svg) ***[!UICONTROL Search schema fields]*** search field. For example, `productListAdd`, or
 
          ![CJA Dataview 2a](assets/cja-dataview-2a.png){zoomable="yes"}
 
-      - traverse down to the schema field within ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) **[!UICONTROL Event datasets]** ![Chevron](https://spectrum.adobe.com/static/icons/ui_18/ChevronSize100.svg). <br/>For example, ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) **[!UICONTROL Event datasets]** ![Chevron](https://spectrum.adobe.com/static/icons/ui_18/ChevronSize100.svg) ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) **[!UICONTROL commerce]** ![Chevron](https://spectrum.adobe.com/static/icons/ui_18/ChevronSize100.svg) ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) **[!UICONTROL productListAdds]** ![Chevron](https://spectrum.adobe.com/static/icons/ui_18/ChevronSize100.svg)
+      - traverse down to the schema field within ![Folder](/help/assets/icons/Folder.svg) **[!UICONTROL Event datasets]** ![Chevron](/help/assets/icons/ChevronDown.svg). <br/>For example, ![Folder](/help/assets/icons/Folder.svg) **[!UICONTROL Event datasets]** ![Chevron](/help/assets/icons/ChevronDown.svg) ![Folder](/help/assets/icons/Folder.svg) **[!UICONTROL commerce]** ![Chevron](/help/assets/icons/ChevronDown.svg) ![Folder](/help/assets/icons/Folder.svg) **[!UICONTROL productListAdds]** ![Chevron](/help/assets/icons/ChevronDown.svg)
 
         ![CJA Dataview 2a](assets/cja-dataview-2b.png){zoomable="yes"}
 
@@ -232,7 +232,7 @@ In this section of the lesson, you create a project that shows reports and visua
 
 To create your project:
 
-1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) menu in the top right.
+1. Navigate to the Customer Journey Analytics interface using the Apps ![Apps](/help/assets/icons/Apps.svg) menu in the top right.
 
 1. Select **[!UICONTROL Workspace]** from the top menu bar.
 
@@ -287,12 +287,12 @@ To report on the screens viewed in the app:
    ![CJA Projects 7](assets/cja-projects-7.png){zoomable="yes"}
    Your freeform table now shows screen views for each day for your selected time period. However, you want to show the number of screen views for each of the different screens used in the app.
 
-1. To show the **[!UICONTROL DIMENSIONS]** list of components, select ![Cross](https://spectrum.adobe.com/static/icons/ui_18/CrossSize100.svg) to remove the ![Event](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Event_18_N.svg) **[!UICONTROL Metrics]** filter from the components rail.
+1. To show the **[!UICONTROL DIMENSIONS]** list of components, select ![Cross](/help/assets/icons/CrossSize75.svg) to remove the ![Event](/help/assets/icons/Event.svg) **[!UICONTROL Metrics]** filter from the components rail.
    ![CJA Project 8](assets/cja-projects-8.png){zoomable="yes"}
 
 1. Select **[!UICONTROL Show all]** below the **[!UICONTROL DIMENSIONS]** list.
 
-1. Drag and drop the **[!UICONTROL Screen Name]** component on the **[!UICONTROL Day]** header. The operation shows ![Switch](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Switch_18_N.svg) **[!UICONTROL Replace]** to indicate the replacement of the dimension.
+1. Drag and drop the **[!UICONTROL Screen Name]** component on the **[!UICONTROL Day]** header. The operation shows ![Switch](/help/assets/icons/Switch.svg) **[!UICONTROL Replace]** to indicate the replacement of the dimension.
    ![CJA Projects 9](assets/cja-projects-9.png){zoomable="yes"}
 
 Your first Freeform table in your report is complete.
@@ -308,7 +308,7 @@ Your first Freeform table in your report is complete.
 
 Next, you'll build a Freeform table to report on how users interacted with the app.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) and from the popup ![Freeform table](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Table_18_N.svg) to add a new Freeform table.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) and from the popup ![Freeform table](/help/assets/icons/Table.svg) to add a new Freeform table.
    ![CJA Projects 11](assets/cja-projects-11.png){zoomable="yes"}
 
 1. Rename **[!UICONTROL Freeform table (2)]** to `App Interactions`.
@@ -333,12 +333,12 @@ You now want to report, in a separate panel, on commerce events occurring in the
 
 #### Commerce Events
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) outside of the current [!UICONTROL App Usage] panel, to create a new panel.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) outside of the current [!UICONTROL App Usage] panel, to create a new panel.
    ![CJA Projects 13](assets/cja-projects-13.png){zoomable="yes"}
 
 1. Ensure you select the appropriate time period.
 
-1. Select ![Freeform table](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Table_18_N.svg) **[!UICONTROL Freeform table]** to create a new Freeform table.
+1. Select ![Freeform table](/help/assets/icons/Table.svg) **[!UICONTROL Freeform table]** to create a new Freeform table.
    ![CJA Projects 14](assets/cja-projects-14.png){zoomable="yes"}
 
 1. Rename **[!UICONTROL Panel]** to `Commerce`.
@@ -366,7 +366,7 @@ You now want to report, in a separate panel, on commerce events occurring in the
 
 Next, you'll build a fallout visualization for the commerce funnel that shows how many users that viewed products added these products to their cart, and from there, how many users saved these products for later.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) within the **[!UICONTROL Commerce]** panel and from the popup select ![Fallout](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ConversionFunnel_18_N.svg) (representing the Fallout visualization).
+1. Select ![Add]/help/assets/icons/AddCircle.svg) within the **[!UICONTROL Commerce]** panel and from the popup select ![Fallout](/help/assets/icons/ConversionFunnel.svg) (representing the Fallout visualization).
 
 1. Select **[!UICONTROL Product Views]** from the [!UICONTROL *Add touchpoint*] dropdown list.
    ![CJA Projects 18](assets/cja-projects-18.png){zoomable="yes"} 
@@ -388,13 +388,13 @@ You want to report on how many offers and what offers are displayed to the users
 
 #### Monthly Overview
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) outside of the current Commerce panel, to create a new panel.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) outside of the current Commerce panel, to create a new panel.
 
 1. Rename the **[!UICONTROL Panel]** to `Offers`.
 
 1. Ensure you select the appropriate period.
 
-1. Select ![Freeform table](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Table_18_N.svg) Freeform table to create a new freeform table.
+1. Select ![Freeform table](/help/assets/icons/Table.svg) Freeform table to create a new freeform table.
 
 1. Rename the **[!UICONTROL Freeform table]** to `Monthly Overview`.
 
@@ -415,7 +415,7 @@ Your Monthly Overview for Offers is complete.
 
 You also want to have a report showing which offers were shown in what numbers to the users of the app.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) within the **[!UICONTROL Offers]** panel and ![Freeform table](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Table_18_N.svg)from the popup to add a new Freeform table.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) within the **[!UICONTROL Offers]** panel and ![Freeform table](/help/assets/icons/Table.svg)from the popup to add a new Freeform table.
 
 1. Rename **[!UICONTROL Freeform table (2)]** to `People`.
 
@@ -441,13 +441,13 @@ Your Offers to People report is complete.
 
 Finally, you want to report on store visits.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) outside of the current Offers panel, to create a new panel.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) outside of the current Offers panel, to create a new panel.
 
 1. Rename the **[!UICONTROL Panel]** to `Store Visits`.
    
 1. Ensure you select the appropriate period.
 
-1. Select ![Freeform table](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Table_18_N.svg) Freeform table to create a new freeform table.
+1. Select ![Freeform table](/help/assets/icons/Table.svg) Freeform table to create a new freeform table.
 
 1. Rename **[!UICONTROL Freeform table ]** to `Store Entries / Exits Across Cities`.
 
@@ -455,7 +455,7 @@ Finally, you want to report on store visits.
 
 1. Drag and drop the **[!UICONTROL City]** dimension on the **[!UICONTROL Day]** column header to replace the dimension. The report now shows the cities for the location events. 
 
-1. To remove geolocation events with no cities associated to it select ![Filter](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Filter_18_N.svg), and from the **[!UICONTROL Search]** popup, turn off **[!UICONTROL Include "No value"]**, then select **[!UICONTROL Apply]**.
+1. To remove geolocation events with no cities associated to it select ![Filter](/help/assets/icons/Filter.svg), and from the **[!UICONTROL Search]** popup, turn off **[!UICONTROL Include "No value"]**, then select **[!UICONTROL Apply]**.
 
    ![CJA Projects 22](assets/cja-projects-22.png){zoomable="yes"}
 

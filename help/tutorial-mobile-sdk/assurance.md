@@ -192,7 +192,7 @@ You can now use Assurance to connect to a session.
 
 In Xcode: 
 
-1. Build or rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg). 
+1. Build or rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](/help/assets/icons/Play.svg). 
 
    Optionally, you might want to *clean* your build, especially when you see unexpected results. Select **[!UICONTROL Clean Build Folder…]** from the Xcode **[!UICONTROL Product]** menu. 
 
@@ -236,7 +236,7 @@ In your browser:
    If you are using a simulator:
 
    1. Select **[!UICONTROL Copy Link]**.
-   1. Copy the deep link using ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg)  and use the deep link to open the app with Safari in the simulator.
+   1. Copy the deep link using ![Copy](/help/assets/icons/Copy.svg)  and use the deep link to open the app with Safari in the simulator.
      ![Assurance copy link](assets/assurance-copy-link.png){zoomable="yes"}
     
 1. When the app loads, you are presented with a modal dialog asking you to enter the PIN shown in step 7.
@@ -265,7 +265,7 @@ In your browser:
 
 In Android Studio: 
 
-1. Build or rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg). 
+1. Build or rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](/help/assets/icons/Play.svg). 
 
    Optionally, you might want to *clean* your build, especially when you see unexpected results. Select **[!UICONTROL Clean Project]** from the Android Studio **[!UICONTROL Build]** menu. 
 
@@ -316,7 +316,7 @@ In your browser:
    If you are using a simulator:
 
    1. Select **[!UICONTROL Copy Link]**.
-   1. Copy the deep link using ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg)  and use the deep link to open the app with Chrome in the simulator. 
+   1. Copy the deep link using ![Copy](/help/assets/icons/Copy.svg)  and use the deep link to open the app with Chrome in the simulator. 
    
      ![Assurance copy link](assets/assurance-copy-link.png){zoomable="yes"}
 
@@ -353,13 +353,13 @@ To verify whether your app is using the most up-to-date extensions:
 
 1. Select **[!UICONTROL Configure]**.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) for ![123](https://spectrum.adobe.com/static/icons/workflow_18/Smock_123_18_N.svg) **[!UICONTROL Extension Versions]**.
+1. Select ![Add](/help/assets/icons/AddCircle.svg) for ![123](/help/assets/icons/123.svg) **[!UICONTROL Extension Versions]**.
 
 1. Select **[!UICONTROL Save]**.
 
    ![Configure extension versions](assets/assurance-configure-extension-versions.png){zoomable="yes"}
 
-1. Select ![123](https://spectrum.adobe.com/static/icons/workflow_18/Smock_123_18_N.svg) **[!UICONTROL Extension Versions]** to see an overview of the latest extensions available and the extensions used in your version of the app.
+1. Select ![123](/help/assets/icons/123.svg) **[!UICONTROL Extension Versions]** to see an overview of the latest extensions available and the extensions used in your version of the app.
 
 >[!BEGINTABS]
 

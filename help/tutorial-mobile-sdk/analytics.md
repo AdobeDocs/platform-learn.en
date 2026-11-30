@@ -47,7 +47,7 @@ To send your XDM data from the Edge Network to Adobe Analytics, you configure th
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]** and your datastream. 
    
-1. Then select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add Service]**.
+1. Then select ![Add](/help/assets/icons/AddCircle.svg) **[!UICONTROL Add Service]**.
 
 1. Add **[!UICONTROL Adobe Analytics]** from the [!UICONTROL Service] list, 
 

@@ -104,8 +104,8 @@ To ensure data send from your mobile app to the Edge Network is forwarded to Jou
 
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]**, and select your datastream, for example **[!DNL Luma Mobile App]**.
-1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) **[!UICONTROL Edit]** from the context menu.
-1. In the **[!UICONTROL Datastreams]** > ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure **[!UICONTROL Adobe Journey Optimizer]** is selected. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
+1. Select ![More](/help/assets/icons/MoreSmallList.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit]** from the context menu.
+1. In the **[!UICONTROL Datastreams]** > ![Folder](/help/assets/icons/Folder.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure **[!UICONTROL Adobe Journey Optimizer]** is selected. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
 1. To save your datastream configuration, select **[!UICONTROL Save]**.
 
 
@@ -194,7 +194,7 @@ As discussed in previous lessons, installing a mobile tag extension only provide
 1. Review the [setup instructions](assurance.md#connecting-to-a-session) section to connect your simulator or device to Assurance.
 1. In the Assurance UI, select **[!UICONTROL Configure]**.
     ![configure click](assets/push-validate-config.png){zoomable="yes"}
-1. Select the ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) button next to **[!UICONTROL In-App Messaging]**.
+1. Select the ![Plus]/help/assets/icons/AddCircle.svg) button next to **[!UICONTROL In-App Messaging]**.
 1. Select **[!UICONTROL Save]**.
     ![save](assets/assurance-in-app-config.png){zoomable="yes"}
 1. Select **[!UICONTROL In-App Messaging]** from the left navigation.
@@ -323,7 +323,7 @@ You can validate the in-app messages from within the app itself.
 
 >[!TAB iOS]
 
-1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!UICONTROL Settings]** tab.
 
@@ -334,7 +334,7 @@ You can validate the in-app messages from within the app itself.
 
 >[!TAB Android]
 
-1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!UICONTROL Settings]** tab.
 

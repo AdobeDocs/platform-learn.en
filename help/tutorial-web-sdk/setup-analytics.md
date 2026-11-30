@@ -159,7 +159,7 @@ You might want to change which Adobe Analytics report suite is used when  visito
 To configure the Adobe Analytics report suite override setting in the datastream:
 
 1. Open your datastream
-1. Edit the **[!UICONTROL Adobe Analytics]** configuration by opening the ![more](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg) menu and then selecting **[!UICONTROL Edit]** 
+1. Edit the **[!UICONTROL Adobe Analytics]** configuration by opening the ![more](/help/assets/icons/More.svg) menu and then selecting **[!UICONTROL Edit]** 
 
    ![Overwrite the datastream](assets/datastream-edit-analytics.png)
 
