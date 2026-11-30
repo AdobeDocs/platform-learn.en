@@ -193,7 +193,7 @@ There are many types of activities that you can create in Adobe Target and imple
 
 1. Back in the **[!UICONTROL All Activities]** screen:
 
-    1. Select ![More](/help/assets/icons/MoreSmallListsvg) at your activity.
+    1. Select ![More](/help/assets/icons/MoreSmallList.svg) at your activity.
     1. Select ![Play](/help/assets/icons/Play.svg) **[!UICONTROL Activate]** to activate your A/B test.
 
     ![Activate](assets/target-activate.png){zoomable="yes"}

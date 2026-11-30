@@ -287,12 +287,12 @@ To report on the screens viewed in the app:
    ![CJA Projects 7](assets/cja-projects-7.png){zoomable="yes"}
    Your freeform table now shows screen views for each day for your selected time period. However, you want to show the number of screen views for each of the different screens used in the app.
 
-1. To show the **[!UICONTROL DIMENSIONS]** list of components, select ![Cross](/help/assets/icons/CrossSize100.svg) to remove the ![Event](/help/assets/icons/Event18/svg) **[!UICONTROL Metrics]** filter from the components rail.
+1. To show the **[!UICONTROL DIMENSIONS]** list of components, select ![Cross](/help/assets/icons/CrossSize75.svg) to remove the ![Event](/help/assets/icons/Event.svg) **[!UICONTROL Metrics]** filter from the components rail.
    ![CJA Project 8](assets/cja-projects-8.png){zoomable="yes"}
 
 1. Select **[!UICONTROL Show all]** below the **[!UICONTROL DIMENSIONS]** list.
 
-1. Drag and drop the **[!UICONTROL Screen Name]** component on the **[!UICONTROL Day]** header. The operation shows ![Switch](/help/assets/icons/Switchsvg) **[!UICONTROL Replace]** to indicate the replacement of the dimension.
+1. Drag and drop the **[!UICONTROL Screen Name]** component on the **[!UICONTROL Day]** header. The operation shows ![Switch](/help/assets/icons/Switch.svg) **[!UICONTROL Replace]** to indicate the replacement of the dimension.
    ![CJA Projects 9](assets/cja-projects-9.png){zoomable="yes"}
 
 Your first Freeform table in your report is complete.

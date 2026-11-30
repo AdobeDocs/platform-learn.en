@@ -243,9 +243,9 @@ To validate your setup in Assurance:
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Map & Simulate]** in the left rail.
 1. Move the map to a location of one of your POIs.
-1. Select ![Gear](/help/assets/icons/Gears.svg) Simulate Load POIs. Your POI is identified using a circle and pin.
+1. Select ![Gear](/help/assets/icons/Gear.svg) **[!UICONTROL Simulate Load POIs]**. Your POI is identified using a circle and pin.
 1. Select your POI.
-1. From the popup, select ![Gear](/help/assets/icons/Gears.svg) **[!UICONTROL Simulate Entry Event]**.
+1. From the popup, select ![Gear](/help/assets/icons/Gear.svg) **[!UICONTROL Simulate Entry Event]**.
    
    ![Simulate Entry Event](assets/places-simulate.png){zoomable="yes"}
 
