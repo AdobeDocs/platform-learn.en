@@ -207,8 +207,8 @@ Once you have created a push credential configuration, you must create a configu
 To ensure data send from your mobile app to the Edge Network is forwarded to Journey Optimizer, update your Experience Edge configuration .
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]**, and select your datastream, for example **[!DNL Luma Mobile App]**.
-1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) **[!UICONTROL Edit]** from the context menu.
-1. In the **[!UICONTROL Datastreams]** > ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) >  **[!UICONTROL Adobe Experience Platform]** screen:
+1. Select ![More](/help/assets/icons/MoreSmallList.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit]** from the context menu.
+1. In the **[!UICONTROL Datastreams]** > ![Folder](/help/assets/icons/Folder.svg) >  **[!UICONTROL Adobe Experience Platform]** screen:
 
    1. If not already selected, select **[!UICONTROL AJO Push Profile Dataset]** from **[!UICONTROL Profile Dataset]**. This profile dataset is required when using the `MobileCore.setPushIdentifier` API call (see [Register device token for push notifications](#register-device-token-for-push-notifications)). This selection also ensures that the unique identifier for push notifications (a.k.a. push identifier) is stored as part of the profile of the user.
 
@@ -245,7 +245,7 @@ For your app to work with Journey Optimizer, you must update your tag property.
 1. Review the [setup instructions](assurance.md#connecting-to-a-session) section to connect your simulator or device to Assurance.
 1. In the Assurance UI, select **[!UICONTROL Configure]**.
     ![configure click](assets/push-validate-config.png){zoomable="yes"}
-1. Select ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Push Debug]**.
+1. Select ![Plus]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Push Debug]**.
 1. Select **[!UICONTROL Save]**.
     ![save](assets/push-validate-save.png){zoomable="yes"}
 1. Select **[!UICONTROL Push Debug]** from the left navigation.
@@ -255,7 +255,7 @@ For your app to work with Journey Optimizer, you must update your tag property.
     ![validate](assets/push-validate-confirm.png){zoomable="yes"}
 1. Select the **[!UICONTROL Send Test Push]** tab.
 1. (optional) Change the default details for **[!UICONTROL Title]** and **[!UICONTROL Body]** and ensure you provide all parameters that your app expects, like **[!UICONTROL Advanced]** > **[!UICONTROL Notification Channel]** (required for Android, for example `LUMA_CHANNEL_ID`).
-1. Select ![Bug](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Bug_18_N.svg) **[!UICONTROL Send Test Push Notification]**.
+1. Select ![Bug](/help/assets/icons/Bug.svg) **[!UICONTROL Send Test Push Notification]**.
 1. Check the **[!UICONTROL Test Results]**.
 
    ![Test push notifications from Assurance](assets/test-push.png){zoomable="yes"}
@@ -466,11 +466,11 @@ Events in Journey Optimizer allow you to trigger journeys to send messages, for 
    1. Provide a **[!UICONTROL Description]**, for example `Test event to trigger push notifications in Luma app`.
 
    1. Select the mobile app experience event schema that you created earlier in [Create an XDM schema](create-schema.md) from the **[!UICONTROL Schema]** list, for example **[!DNL Luma Mobile App Event Schema v.1]**.
-   1. Select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) next to the **[!UICONTROL Fields]** list.
+   1. Select ![Edit](/help/assets/icons/Edit.svg) next to the **[!UICONTROL Fields]** list.
 
       ![Edit event step 1](assets/ajo-edit-event1.png){zoomable="yes"}
 
-      In the **[!UICONTROL Fields]** dialog, ensure that the following fields are selected (on top of the default fields that are always selected (**[!UICONTROL _id]**, **[!UICONTROL id]**, and **[!UICONTROL timestamp]**)). You can toggle, using the dropdown list, between **[!UICONTROL Selected]**, **[!UICONTROL All]** and **[!UICONTROL Primary]** or use the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) field.
+      In the **[!UICONTROL Fields]** dialog, ensure that the following fields are selected (on top of the default fields that are always selected (**[!UICONTROL _id]**, **[!UICONTROL id]**, and **[!UICONTROL timestamp]**)). You can toggle, using the dropdown list, between **[!UICONTROL Selected]**, **[!UICONTROL All]** and **[!UICONTROL Primary]** or use the ![Search](/help/assets/icons/Search.svg) field.
 
       * **[!UICONTROL Application Identified (id)]**, 
       * **[!UICONTROL Event Type (eventType)]**, 
@@ -480,7 +480,7 @@ Events in Journey Optimizer allow you to trigger journeys to send messages, for 
       
       Then select **[!UICONTROL Ok]**.
     
-   1. Select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) next to the **[!UICONTROL Event id condition]** field.
+   1. Select ![Edit](/help/assets/icons/Edit.svg) next to the **[!UICONTROL Event id condition]** field.
 
       1. In the **[!UICONTROL Add an event id condition]** dialog, drag and drop **[!UICONTROL Event Type (eventType)]** on to **[!UICONTROL Drag and drop an element here]**.
       1. In the popover, scroll to the bottom and select **[!UICONTROL application.test]** (which is the event type you added earlier to the list of event types as part of [Update your schema](#update-your-schema)). Then scroll up to the top and select **[!UICONTROL Ok]**.
@@ -507,14 +507,14 @@ Your next step is to create the journey that triggers the sending of the push no
    1. Select **[!UICONTROL Ok]**.
       ![Journey properties](assets/ajo-journey-properties.png){zoomable="yes"}
 
-1. Back at the journey canvas, from the **[!UICONTROL EVENTS]**, drag and drop your ![Event](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Globe_18_N.svg) **[!DNL LumaTestEvent]** on the canvas where it shows **[!UICONTROL Select an entry event or a read audience activity]**.
+1. Back at the journey canvas, from the **[!UICONTROL EVENTS]**, drag and drop your ![Event](/help/assets/icons/Globe.svg) **[!DNL LumaTestEvent]** on the canvas where it shows **[!UICONTROL Select an entry event or a read audience activity]**.
 
     * In the **[!UICONTROL Events: LumaTestEvent]** panel, enter a **[!UICONTROL Label]**, for example `Luma Test Event`.
 
-1. From the **[!UICONTROL ACTIONS]** dropdown, drag and drop ![Push](https://spectrum.adobe.com/static/icons/workflow_18/Smock_PushNotification_18_N.svg) **[!UICONTROL Push]** on the ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) appearing to the right of your **[!DNL LumaTestEvent]** activity. In the **[!UICONTROL Actions: Push]** pane:
+1. From the **[!UICONTROL ACTIONS]** dropdown, drag and drop ![Push](/help/assets/icons/PushNotification.svg) **[!UICONTROL Push]** on the ![Add]/help/assets/icons/AddCircle.svg) appearing to the right of your **[!DNL LumaTestEvent]** activity. In the **[!UICONTROL Actions: Push]** pane:
    
     1. Provide a **[!UICONTROL Label]**, for example `Luma Test Push Notification`, provide a **[!UICONTROL Description]**, for example `Test push notification for Luma mobile app`, select **[!UICONTROL Transactional]** from the **[!UICONTROL Category]** list and select **[!DNL Luma]** from the **[!UICONTROL Push surface]**.
-    1. Select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) **[!UICONTROL Edit content]** to start editing the actual push notification.
+    1. Select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit content]** to start editing the actual push notification.
    
        ![Push properties](assets/ajo-push-properties.png){zoomable="yes"}
 
@@ -522,7 +522,7 @@ Your next step is to create the journey that triggers the sending of the push no
 
        1. Enter a **[!UICONTROL Title]**, for example `Luma Test Push Notification` and enter a **[!UICONTROL Body]**, for example `Test push notification for Luma mobile app`.
        1. Optionally, you can enter a link to an image (.png or .jpg) in **[!UICONTROL Add media]**. If you do so, the image is part of the push notification. Note that if you do, you need to take care of properly handling the image in your mobile app.
-       1. To save and leave the editor, select ![Chevron left](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ChevronLeft_18_N.svg).
+       1. To save and leave the editor, select ![Chevron left](/help/assets/icons/ChevronLeft.svg).
    
           ![Push editor](assets/ajo-push-editor.png){zoomable="yes"}
 
@@ -682,7 +682,7 @@ To validate the push notification event and journey:
 
 >[!TAB iOS]
 
-1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!UICONTROL Settings]** tab.
 
@@ -695,7 +695,7 @@ To validate the push notification event and journey:
 
 >[!TAB Android]
 
-1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!UICONTROL Settings]** tab.
 

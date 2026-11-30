@@ -72,8 +72,8 @@ In this lesson, you will
 To ensure data sent from your mobile app to Platform Edge Network is forwarded to Journey Optimizer - Decision Management, update your datastream.
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]**, and select your datastream, for example **[!DNL Luma Mobile App]**.
-1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) **[!UICONTROL Edit]** from the context menu.
-1. In the **[!UICONTROL Datastreams]** > ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure **[!UICONTROL Offer Decisioning]**, **[!UICONTROL Edge Segmentation]**, and **[!UICONTROL Adobe Journey Optimizer]** are selected. If you do the Target lesson, select **[!UICONTROL Personalization Destinations]**, too. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
+1. Select ![More](/help/assets/icons/MoreSmallList.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit]** from the context menu.
+1. In the **[!UICONTROL Datastreams]** > ![Folder](/help/assets/icons/Folder.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure **[!UICONTROL Offer Decisioning]**, **[!UICONTROL Edge Segmentation]**, and **[!UICONTROL Adobe Journey Optimizer]** are selected. If you do the Target lesson, select **[!UICONTROL Personalization Destinations]**, too. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
 1. To save your datastream configuration, select **[!UICONTROL Save]** .
 
    ![AEP datastream configuration](assets/datastream-aep-configuration-offers.png){zoomable="yes"}
@@ -95,8 +95,8 @@ To ensure data sent from your mobile app to Platform Edge Network is forwarded t
 1. Navigate to the Data Collection interface and select **[!UICONTROL Schemas]** from the left rail.
 1. Select **[!UICONTROL Browse]** from the top bar.
 1. Select your schema to open it.
-1. In the schema editor, select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** next to Field groups.
-1. In the **[!UICONTROL Add fields groups]** dialog, ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) search for `proposition`, select **[!UICONTROL Experience Event - Proposition Interactions]** and select **[!UICONTROL Add field groups]**. This field group collects the experience event data relevant to offers, like what offer is presented, as part of which collection, decision, and other parameters (see later in this lesson)? But also what is happening with the offer? Is it displayed, interacted with, dismissed, and so forth?
+1. In the schema editor, select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** next to Field groups.
+1. In the **[!UICONTROL Add fields groups]** dialog, ![Search](/help/assets/icons/Search.svg) search for `proposition`, select **[!UICONTROL Experience Event - Proposition Interactions]** and select **[!UICONTROL Add field groups]**. This field group collects the experience event data relevant to offers, like what offer is presented, as part of which collection, decision, and other parameters (see later in this lesson)? But also what is happening with the offer? Is it displayed, interacted with, dismissed, and so forth?
    ![Proposition](assets/schema-fieldgroup-proposition.png){zoomable="yes"}
 1. Select **[!UICONTROL Save]** to save the changes to your schema.
 
@@ -106,7 +106,7 @@ To ensure data sent from your mobile app to Platform Edge Network is forwarded t
 To validate your setup in Assurance:
 
 1. Go to the Assurance UI.
-1. Select **[!UICONTROL Configure]** in left rail and select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Validate Setup]** underneath **[!UICONTROL OFFER DECISIONING AND TARGET]**.
+1. Select **[!UICONTROL Configure]** in left rail and select ![Add]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Validate Setup]** underneath **[!UICONTROL OFFER DECISIONING AND TARGET]**.
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Validate Setup]** in the left rail. Both datastream setup and the SDK setup in your application are validated.
    ![AJO Decisioning validation](assets/ajo-decisioning-validation.png){zoomable="yes"}
@@ -116,7 +116,7 @@ To validate your setup in Assurance:
 
 Before you can actually create offers, you have to define how and where these offers can be placed in the mobile app. In Decision Management, you define placements for this purpose and you define a placement for the mobile channel that supports a JSON payload:
 
-1. In the Journey Optimizer UI, select ![Components](https://spectrum.adobe.com/static/icons/workflow_18/Smock_OfferActivities_18_N.svg)  **[!UICONTROL Components]** from **[!UICONTROL DECISION MANAGEMENT]** in the left rail.
+1. In the Journey Optimizer UI, select ![Components](/help/assets/icons/OfferActivities.svg)  **[!UICONTROL Components]** from **[!UICONTROL DECISION MANAGEMENT]** in the left rail.
 
 1. Select **[!UICONTROL Placements]** from the top bar. 
    
@@ -124,7 +124,7 @@ Before you can actually create offers, you have to define how and where these of
 
 To create the Mobile JSON placement: 
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) Create placement.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) Create placement.
 
    1. in the **[!UICONTROL Details]** section, enter `Mobile JSON` as the **[!UICONTROL Name]**, select **[!UICONTROL Mobile]** from **[!UICONTROL Channel type]** and **[!UICONTROL JSON]** from **[!UICONTROL Content type]**.
    1. Select **[!UICONTROL Save]** to save the placement.
@@ -135,7 +135,7 @@ To create the Mobile JSON placement:
 
 ## Create offers
 
-1. In the Journey Optimizer UI, select ![Offers](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Offers_18_N.svg)  **[!UICONTROL Offers]** from **[!UICONTROL DECISION MANAGEMENT]** in the left rail.
+1. In the Journey Optimizer UI, select ![Offers](/help/assets/icons/Offers.svg)  **[!UICONTROL Offers]** from **[!UICONTROL DECISION MANAGEMENT]** in the left rail.
 1. In the **[!UICONTROL Offers]** screen, select **[!UICONTROL Browse]** to see the list of offers.
 1. Select **[!UICONTROL Create offer]**.
 1. In the **[!UICONTROL New offer]** dialog, select **[!UICONTROL Personalized offer]** and click **[!UICONTROL Next]**.
@@ -145,7 +145,7 @@ To create the Mobile JSON placement:
       ![Offers - Details](assets/ajo-offers-details.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Add representations]** step of **[!UICONTROL Create new personalized offer]**:
-   1. Select ![Mobile](https://spectrum.adobe.com/static/icons/workflow_18/Smock_DevicePhone_18_N.svg) **[!UICONTROL Mobile]** from **[!UICONTROL Channel]** list, and select **[!UICONTROL Mobile JSON]** from the **[!UICONTROL Placement]** list.
+   1. Select ![Mobile](/help/assets/icons/DevicePhone.svg) **[!UICONTROL Mobile]** from **[!UICONTROL Channel]** list, and select **[!UICONTROL Mobile JSON]** from the **[!UICONTROL Placement]** list.
    1. Select **[!UICONTROL Custom]** for **[!UICONTROL Content]**.
    1. Select **[!UICONTROL Add content]**. In the **[!UICONTROL Add personalization]** dialog:
       1. In case a [!UICONTROL Mode] selector is available, ensure it is set to **[!UICONTROL JSON]**.
@@ -176,9 +176,9 @@ To create the Mobile JSON placement:
 
 1. Repeat steps 3 - 8 to create four more offers with different names and content. All other configuration values, for example Start date and time or Priority, are similar to the first offer you created. You can quickly create duplicate and edit offers.
 
-   1. In Journey Optimizer UI, select ![Offers](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Offers_18_N.svg) **[!UICONTROL Offers]** from the left rail, then select Offers from the top bar.
+   1. In Journey Optimizer UI, select ![Offers](/help/assets/icons/Offers.svg) **[!UICONTROL Offers]** from the left rail, then select Offers from the top bar.
    1. Select the row of the offer that you created.
-   1. In the right pane, select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmall_18_N.svg) **[!UICONTROL More actions]** and from the context menu select ![Duplicate](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Duplicate_18_N.svg) **[!UICONTROL Duplicate]**.
+   1. In the right pane, select ![More](/help/assets/icons/MoreSmall.svg) **[!UICONTROL More actions]** and from the context menu select ![Duplicate](/help/assets/icons/Duplicate.svg) **[!UICONTROL Duplicate]**.
 
       Use the table below to define the four other offers.
 
@@ -197,7 +197,7 @@ To create the Mobile JSON placement:
    1. In the **[!UICONTROL Details]** step of **[!UICONTROL Create new fallback offer]**, enter a **[!UICONTROL Name]** for the offer, for example `Luma - Fallback Offer`, and select **[!UICONTROL Next]**.
 
    1. In the **[!UICONTROL Add representations]** step of  **[!UICONTROL Create new fallback offer]**:
-      1. Select ![Mobile](https://spectrum.adobe.com/static/icons/workflow_18/Smock_DevicePhone_18_N.svg) **[!UICONTROL Mobile]** from **[!UICONTROL Channel]** list, and select **[!UICONTROL Mobile JSON]** from **[!UICONTROL Placement]** list.
+      1. Select ![Mobile](/help/assets/icons/DevicePhone.svg) **[!UICONTROL Mobile]** from **[!UICONTROL Channel]** list, and select **[!UICONTROL Mobile JSON]** from **[!UICONTROL Placement]** list.
       1. Select **[!UICONTROL Custom]** for **[!UICONTROL Content]**.
       1. Select **[!UICONTROL Add content]**. 
       1. In the **[!UICONTROL Add personalization]** dialog, enter the following JSON and select **[!UICONTROL Save]**:
@@ -227,7 +227,7 @@ To present an offer to your mobile app user, you must define an offer collection
 
 1. In the Journey Optimizer UI, select **[!UICONTROL Offers]** from the left rail.
 1. Select **[!UICONTROL Collections]** from the top bar.
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Create collection]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Create collection]**.
 1. In the **[!UICONTROL New collection]** dialog, enter a **[!UICONTROL Name]** for your collection, for example `Luma - Mobile App Collection`, select **[!UICONTROL Create static collection]**, and click **[!UICONTROL Next]**.
 1. In **[!DNL Luma - Mobile App Collection]**, select the offers you want to include in the collection. For this tutorial, pick the five offers you created. You can easily filter the list using the search field, for example by typing **[!DNL Luma]**.
 1. Select **[!UICONTROL Save]**.
@@ -251,14 +251,14 @@ See [Key steps to create and manage offers](https://experienceleague.adobe.com/e
 
 1. In the Journey Optimizer UI, select **[!UICONTROL Offers]** from the left rail.
 1. Select **[!UICONTROL Decisions]** from the top bar.
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Create decision]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Create decision]**.
 1. In the **[!UICONTROL Details]** step of **[!UICONTROL Create a new offer decision]**:
    1. Enter a **[!UICONTROL Name]** for the decision, for example `Luma - Mobile App Decision`, enter **[!UICONTROL Start date and time]** and **[!UICONTROL End date and time]**.
    1. Select **[!UICONTROL Next]**.
 
 1. In the **[!UICONTROL Add decision scopes]** step of **[!UICONTROL Create a new offer decision]**:
    1. Select **[!UICONTROL Mobile JSON]** from **[!UICONTROL Placement]** list.
-   1. In the **[!UICONTROL Evaluation Criteria]** tile, select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]**.
+   1. In the **[!UICONTROL Evaluation Criteria]** tile, select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]**.
       1. In the **[!UICONTROL Add Offer Collection]** dialog, select your offer collection. For example, **[!DNL Luma - Mobile App Collection]**.
       1. Select **[!UICONTROL Add]**.
    
@@ -282,7 +282,7 @@ Your offer decision, consisting of a set of offers, is now ready for use. To use
 1. In the Journey Optimizer UI, select **[!UICONTROL Offers]**.
 1. Select **[!UICONTROL Decisions]** from the top bar.
 1. Select your decision, for example **[!DNL Luma - Mobile App Decision]**.
-1. In the **[!UICONTROL Decision scopes]** tile, select ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg) **[!UICONTROL Copy]**.
+1. In the **[!UICONTROL Decision scopes]** tile, select ![Copy](/help/assets/icons/Copy.svg) **[!UICONTROL Copy]**.
 1. From the contextual menu, select **[!UICONTROL Decision scope]**.
    
    ![Copy decision scope](assets/ajo-copy-decisionscope.png){zoomable="yes"} 
@@ -520,7 +520,7 @@ As discussed in previous lessons, installing a mobile tag extension only provide
 
 >[!TAB iOS]
 
-1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!DNL Personalization]** tab.
 
@@ -533,7 +533,7 @@ As discussed in previous lessons, installing a mobile tag extension only provide
 
 >[!TAB Android]
 
-1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!DNL Personalization]** tab.
 
@@ -550,7 +550,7 @@ As discussed in previous lessons, installing a mobile tag extension only provide
 To validate the offers implementation in Assurance:
 
 1. Review the [setup instructions](assurance.md#connecting-to-a-session) section to connect your simulator or device to Assurance.
-1. Select **[!UICONTROL Configure]** in left rail and select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Review & Simulate]** underneath **[!UICONTROL ADOBE JOURNEY OPTIMIZER DECISIONING]**.
+1. Select **[!UICONTROL Configure]** in left rail and select ![Add]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Review & Simulate]** underneath **[!UICONTROL ADOBE JOURNEY OPTIMIZER DECISIONING]**.
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Review & Simulate]** in the left rail. Both datastream setup is validated and the SDK setup in your application.
 1. Select **[!UICONTROL Requests]** at the top bar. You see your **[!UICONTROL Offers]** requests.

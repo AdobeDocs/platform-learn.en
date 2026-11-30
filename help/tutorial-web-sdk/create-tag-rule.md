@@ -173,7 +173,7 @@ Start by tracking product views on the product detail page of Luma:
 
 1. Select **[!UICONTROL Add Rule]**
 1. Name it  [!UICONTROL `product detail pages - adobeDataLayer push - set product details variables - 20`]
-1. Select the ![+ symbol](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) under Event to add a new trigger
+1. Select the ![+ symbol](/help/assets/icons/AddCircle.svg) under Event to add a new trigger
 1. Under **[!UICONTROL Extension]**, select **[!UICONTROL Adobe Client Data Layer]**
 1. Under **[!UICONTROL Event Type]**, select **[!UICONTROL Data Pushed]**
 1. Select to open **[!UICONTROL Advanced Options]**, type in `20`. This order value ensures the rule runs _after_ the global variables rule.
@@ -234,7 +234,7 @@ Now, let's map our array to the XDM object:
 
 
 1. Create a new rule named `cart page - adobeDataLayer push - set cart variables - 20`
-1. Select the ![+ symbol](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) under Event to add a new trigger
+1. Select the ![+ symbol](/help/assets/icons/AddCircle.svg) under Event to add a new trigger
 1. Under **[!UICONTROL Extension]**, select **[!UICONTROL Adobe Client Data Layer]**
 1. Under **[!UICONTROL Event Type]**, select **[!UICONTROL Data Pushed]**
 1. Select to open **[!UICONTROL Advanced Options]**, type in `20`. This order value ensures the rule runs _after_ the global variables rule.
@@ -271,7 +271,7 @@ Now, let's map our array to the XDM object:
 Create another rule for purchase events:
 
 1. Create a new rule named `order confirmation - adobeDataLayer push - set purchase variables -  20`
-1. Select the ![+ symbol](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) under Event to add a new trigger
+1. Select the ![+ symbol](/help/assets/icons/AddCircle.svg) under Event to add a new trigger
 1. Under **[!UICONTROL Extension]**, select **[!UICONTROL Adobe Client Data Layer]**
 1. Under **[!UICONTROL Event Type]**, select **[!UICONTROL Data Pushed]**
 1. Select to open **[!UICONTROL Advanced Options]**, type in `20`. This order value ensures the rule runs _after_ the global variables rule.
@@ -307,7 +307,7 @@ Now that you have set the variables, you can create the rule to send the complet
 
 
 1. Create a new rule named `all pages - adobeDataLayer push - send event - 50`
-1. Select the ![+ symbol](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) under Event to add a new trigger
+1. Select the ![+ symbol](/help/assets/icons/AddCircle.svg) under Event to add a new trigger
 1. Under **[!UICONTROL Extension]**, select **[!UICONTROL Adobe Client Data Layer]**
 1. Under **[!UICONTROL Event Type]**, select **[!UICONTROL Data Pushed]**
 1. Select to open **[!UICONTROL Advanced Options]**, type in `50` (which is probably the default). This order value ensures the rule runs _after_ the variable-setting rules.

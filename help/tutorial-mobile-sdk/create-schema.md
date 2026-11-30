@@ -52,7 +52,7 @@ In this lesson, you will:
 
 1. Make sure you are in the Experience Platform sandbox you are using for this tutorial.
 
-1. Open the app switcher ![App Switcher](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg)  (at the top right), 
+1. Open the app switcher ![App Switcher](/help/assets/icons/Apps.svg)  (at the top right), 
 
 1. Select **[!UICONTROL Data Collection]** from the menu.
 
@@ -121,13 +121,13 @@ For learning purposes, you use prebuilt and custom field groups.
     ![Schema name and review](assets/schema-wizard-name-and-review.png){zoomable="yes"}
 
 
-1. Select ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **Add** next to **[!UICONTROL Field groups]**.
+1. Select ![Plus](/help/assets/icons/AddCircle.svg) **Add** next to **[!UICONTROL Field groups]**.
 
    ![Add field group](assets/add-field-group.png){zoomable="yes"}
 
 1. Search for `Consumer Experience Event`.
 
-1. Select ![Preview](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Preview_18_N.svg) to preview the fields and/or read the description for more details before selecting a field group.
+1. Select ![Preview](/help/assets/icons/Preview.svg) to preview the fields and/or read the description for more details before selecting a field group.
 
 1. Select **Consumer Experience Event**.
 
@@ -169,7 +169,7 @@ You begin by creating a custom data type describing the two events:
     > Always use readable, descriptive [!UICONTROL display names] for your custom fields. This practice makes custom fields more accessible to marketers when the fields surface in downstream services like the segment builder.
 
 
-1. To add a field, select the ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) button. 
+1. To add a field, select the ![Plus](/help/assets/icons/AddCircle.svg) button. 
  
     
 1. This field is a container object for app interaction, so provide a camel-case **[!UICONTROL Field name]** `appInteraction`, **[!UICONTROL Display name]** `App Interaction`, and select `Object` from the **[!UICONTROL Type]** list.
@@ -178,7 +178,7 @@ You begin by creating a custom data type describing the two events:
 
     ![Adding new app action event](assets/schema-datatype-app-action.png){zoomable="yes"}
 
-1. To measure how often an action has occurred, add a field by selecting the ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) button next to the **[!UICONTROL appInteraction]** object you created. 
+1. To measure how often an action has occurred, add a field by selecting the ![Plus]/help/assets/icons/AddCircle.svg) button next to the **[!UICONTROL appInteraction]** object you created. 
 
 1. Give it a camel-case **[!UICONTROL Field name]** `appAction`, **[!UICONTROL Display name]** of `App Action` and **[!UICONTROL Type]** `Measure`. 
 
@@ -188,7 +188,7 @@ You begin by creating a custom data type describing the two events:
 
     ![Adding action name field](assets/schema-datatype-action-name.png){zoomable="yes"}
 
-1. Add a field describing the type of interaction by selecting the ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) button next to the **[!UICONTROL appInteraction]** object. 
+1. Add a field describing the type of interaction by selecting the ![Plus]/help/assets/icons/AddCircle.svg) button next to the **[!UICONTROL appInteraction]** object. 
 
 1. Give it a **[!UICONTROL Field name]** `name`, **[!UICONTROL Display name]** of `Name` and **[!UICONTROL Type]** `String`. 
 
@@ -210,7 +210,7 @@ Now, add a custom field group using your custom data type:
 
 1. Open the schema that you created earlier in this lesson.
 
-1. Select ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** next to **[!UICONTROL Field groups]**.
+1. Select ![Plus]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** next to **[!UICONTROL Field groups]**.
 
     ![Adding new field group](assets/schema-fieldgroup-add.png){zoomable="yes"}
 
@@ -224,7 +224,7 @@ Now, add a custom field group using your custom data type:
 
 1. From the main composition screen, select **[!UICONTROL App Interactions**].
 
-1. Add a field to the root of the schema by selecting the ![Plus](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) button next to the schema name.
+1. Add a field to the root of the schema by selecting the ![Plus]/help/assets/icons/AddCircle.svg) button next to the schema name.
 
 1. In the right rail, provide a **[!UICONTROL Field name]** of `appInformation`, a **[!UICONTROL Display name]** of `App Information`, and a **[!UICONTROL Type]** of `App Information`.
 

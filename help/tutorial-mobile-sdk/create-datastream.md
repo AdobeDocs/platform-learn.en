@@ -85,7 +85,7 @@ You might also want to enable the Adobe Experience Platform service.
 >
 >You can only enable the Adobe Experience Platform service when having created an event dataset. If you don't already have an event dataset created, follow the instructions [here](platform.md).
 
-1. Click ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add Service]** to add another service.
+1. Click ![Add](/help/assets/icons/AddCircle.svg) **[!UICONTROL Add Service]** to add another service.
 
 1. Select **[!UICONTROL Adobe Experience Platform]** from the [!UICONTROL Service] list.
 

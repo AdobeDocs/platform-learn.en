@@ -76,7 +76,7 @@ To ensure data send from your mobile app to Experience Platform Edge Network is 
 1. Select **[!UICONTROL Add Service]** and select **[!UICONTROL Adobe Target]** from the **[!UICONTROL Service]** list.
 1. If you are a Target Premium customer and would like to use property tokens, enter the Target **[!UICONTROL Property Token]** value that you want to use for this integration. Target Standard users can skip this step. 
 
-   You can find your properties in the Target UI, in **[!UICONTROL Administration]** > **[!UICONTROL Properties]**. Select ![Code](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Code_18_N.svg) to reveal the property token for the property you want to use. The property token has a format like `"at_property": "xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"`; you must only enter the value `xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx`.
+   You can find your properties in the Target UI, in **[!UICONTROL Administration]** > **[!UICONTROL Properties]**. Select ![Code](/help/assets/icons/Code.svg) to reveal the property token for the property you want to use. The property token has a format like `"at_property": "xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx"`; you must only enter the value `xxxxxxxx-xxxx-xxxxx-xxxx-xxxxxxxxxxxx`.
 
    Optionally, you can specify a Target Environment ID. Target uses environments to organize your sites and pre-production environments for easy management and separate reporting. The preset environments include Production, Staging, and Development. See [Environments](https://experienceleague.adobe.com/en/docs/target/using/administer/environments) and [Target Environment ID](https://experienceleague.adobe.com/en/docs/platform-learn/implement-web-sdk/applications-setup/setup-target) for more information.
 
@@ -92,8 +92,8 @@ To ensure data send from your mobile app to Experience Platform Edge Network is 
 To ensure data send from your mobile app to the Edge Network is forwarded to Journey Optimizer - Decision Management, update your datastream configuration.
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]**, and select your datastream, for example **[!DNL Luma Mobile App]**.
-1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Edit_18_N.svg) **[!UICONTROL Edit]** from the context menu.
-1. In the **[!UICONTROL Datastreams]** > ![Folder](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Folder_18_N.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure that **[!UICONTROL Offer Decisioning]**, **[!UICONTROL Edge Segmentation]**, and **[!UICONTROL Personalization Destinations]** are selected. If you also follow the Journey Optimizer lessons, you select **[!UICONTROL Adobe Journey Optimizer]**. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
+1. Select ![More](/help/assets/icons/MoreSmallList.svg) for **[!UICONTROL Experience Platform]** and select ![Edit](/help/assets/icons/Edit.svg) **[!UICONTROL Edit]** from the context menu.
+1. In the **[!UICONTROL Datastreams]** > ![Folder](/help/assets/icons/Folder.svg) >  **[!UICONTROL Adobe Experience Platform]** screen, ensure that **[!UICONTROL Offer Decisioning]**, **[!UICONTROL Edge Segmentation]**, and **[!UICONTROL Personalization Destinations]** are selected. If you also follow the Journey Optimizer lessons, you select **[!UICONTROL Adobe Journey Optimizer]**. See [Adobe Experience Platform settings](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure) for more information.
 1. To save your datastream configuration, select **[!UICONTROL Save]** .
 
    ![AEP datastream configuration](assets/datastream-aep-configuration-target.png){zoomable="yes"}
@@ -118,7 +118,7 @@ Although this lesson is about A/B tests in Target, the result of a test is seen 
 1. Navigate to Data Collection interface and select **[!UICONTROL Schemas]** from the left rail.
 1. Select **[!UICONTROL Browse]** from the top bar.
 1. Select your schema to open it.
-1. In the schema editor, select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** next to **[!UICONTROL Field groups]**.
+1. In the schema editor, select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** next to **[!UICONTROL Field groups]**.
 1. In the **[!UICONTROL Add field groups]** dialog, search for `proposition`, select **[!UICONTROL Experience Event - Proposition Interactions]** and select **[!UICONTROL Add field groups]**.
    ![Proposition](assets/schema-fieldgroup-proposition.png){zoomable="yes"}
 1. To save the changes to your schema, select **[!UICONTROL Save]**.
@@ -129,7 +129,7 @@ Although this lesson is about A/B tests in Target, the result of a test is seen 
 To validate your setup in Assurance:
 
 1. Go to the Assurance UI.
-1. Select **[!UICONTROL Configure]** in left rail and select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Validate Setup]** underneath **[!UICONTROL OFFER DECISIONING AND TARGET]**.
+1. Select **[!UICONTROL Configure]** in left rail and select ![Add]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Validate Setup]** underneath **[!UICONTROL OFFER DECISIONING AND TARGET]**.
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Validate Setup]** in the left rail. Both datastream setup is validated and the SDK setup in your application.
    ![AJO Decisioning validation](assets/ajo-decisioning-validation.png){zoomable="yes"} 
@@ -193,8 +193,8 @@ There are many types of activities that you can create in Adobe Target and imple
 
 1. Back in the **[!UICONTROL All Activities]** screen:
 
-    1. Select ![More](https://spectrum.adobe.com/static/icons/workflow_18/Smock_MoreSmallList_18_N.svg) at your activity.
-    1. Select ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg) **[!UICONTROL Activate]** to activate your A/B test.
+    1. Select ![More](/help/assets/icons/MoreSmallListsvg) at your activity.
+    1. Select ![Play](/help/assets/icons/Play.svg) **[!UICONTROL Activate]** to activate your A/B test.
 
     ![Activate](assets/target-activate.png){zoomable="yes"}
 
@@ -369,7 +369,7 @@ You can send additional Target parameters (like mbox, profile, product, or order
 
 >[!TAB iOS]
 
-1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Xcode, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!UICONTROL Personalization]** tab.
 
@@ -380,7 +380,7 @@ You can send additional Target parameters (like mbox, profile, product, or order
 
 >[!TAB Android]
 
-1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Play_18_N.svg).
+1. Rebuild and run the app in the simulator or on a physical device from Android Studio, using ![Play](/help/assets/icons/Play.svg).
 
 1. Go to the **[!DNL Personalization]** tab.
 
@@ -396,7 +396,7 @@ You can send additional Target parameters (like mbox, profile, product, or order
 To validate the A/B test in Assurance:
 
 1. Review the [setup instructions](assurance.md#connecting-to-a-session) section to connect your simulator or device to Assurance.
-1. Select **[!UICONTROL Configure]** in left rail and select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) next to **[!UICONTROL Review & Simulate]** underneath **[!UICONTROL OFFER DECSIONING AND TARGET]**.
+1. Select **[!UICONTROL Configure]** in left rail and select ![Add]/help/assets/icons/AddCircle.svg) next to **[!UICONTROL Review & Simulate]** underneath **[!UICONTROL OFFER DECSIONING AND TARGET]**.
 1. Select **[!UICONTROL Save]**.
 1. Select **[!UICONTROL Review & Simulate]** in the left rail. Both datastream setup is validated and the SDK setup in your application.
 1. Select **[!UICONTROL Requests]** at the top bar. You see your **[!DNL Target]** requests.

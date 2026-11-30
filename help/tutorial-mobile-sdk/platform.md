@@ -54,12 +54,12 @@ In this lesson, you will:
 
 All data that is successfully ingested into Adobe Experience Platform is persisted within the data lake as datasets. A dataset is a storage and management construct for a collection of data (typically a table) that contains a schema (columns) and fields (rows). Datasets also contain metadata that describes various aspects of the data they store. See the [documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/overview) for more information.
 
-1. Navigate to the Experience Platform UI. Select **[!UICONTROL Experience Platform]** from the Apps ![Apps](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) menu in the top right.
+1. Navigate to the Experience Platform UI. Select **[!UICONTROL Experience Platform]** from the Apps ![Apps](/help/assets/icons/Apps.svg) menu in the top right.
 
 
 1. Select **[!UICONTROL Datasets]** from the left navigation menu.
 
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Create dataset]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Create dataset]**.
 
 1. Select **[!UICONTROL Create dataset from schema]**.
 ![dataset home](assets/dataset-create.png){zoomable="yes"}
@@ -86,7 +86,7 @@ To send your XDM data from the Edge Network to Adobe Experience Platform, add th
 
 1. In the Data Collection UI, select **[!UICONTROL Datastreams]** and your datastream. 
    
-1. Then select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add Service]**.
+1. Then select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add Service]**.
 
 1. Select **[!UICONTROL Adobe Experience Platform]** from the [!UICONTROL Service] list.
 

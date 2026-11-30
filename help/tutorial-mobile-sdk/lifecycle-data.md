@@ -116,21 +116,21 @@ The previous exercise dispatches the foreground and background events to Adobe E
 1. Select **[!UICONTROL Create New Rule]**.
    ![Create New Rule](assets/rules-create-new.png){zoomable="yes"}
 1. In the **[!UICONTROL Create Rule]** screen, enter `Application Status` for **[!UICONTROL Name]**.
-1. Select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** below **[!UICONTROL EVENTS]**.
+1. Select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** below **[!UICONTROL EVENTS]**.
    ![Create Rule dialog](assets/rule-create-name.png){zoomable="yes"} 
 1. In the **[!UICONTROL Event Configuration]** step:
    1. Select **[!UICONTROL Mobile Core]** as the **[!UICONTROL Extension]**.
    1. Select **[!UICONTROL Foreground]** as the **[!UICONTROL Event Type]**.
    1. Select **[!UICONTROL Keep Changes]**.
       ![Rule Event Configuration](assets/rule-event-configuration.png){zoomable="yes"}
-1. Back in the **[!UICONTROL Create Rule]** screen, select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** next to **[!UICONTROL Mobile Core - Foreground]**.
+1. Back in the **[!UICONTROL Create Rule]** screen, select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** next to **[!UICONTROL Mobile Core - Foreground]**.
    ![Next event configuration](assets/rule-event-configuration-next.png){zoomable="yes"}
 1. In the **[!UICONTROL Event Configuration]** step:
    1. Select **[!UICONTROL Mobile Core]** as the **[!UICONTROL Extension]**.
    1. Select **[!UICONTROL Background]** as the **[!UICONTROL Event Type]**.
    1. Select **[!UICONTROL Keep Changes]**.
       ![Rule Event Configuration](assets/rule-event-configuration-background.png){zoomable="yes"}
-1. Back in the **[!UICONTROL Create Rule]** screen, select ![Add](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add]** underneath **[!UICONTROL ACTIONS]**.
+1. Back in the **[!UICONTROL Create Rule]** screen, select ![Add]/help/assets/icons/AddCircle.svg) **[!UICONTROL Add]** underneath **[!UICONTROL ACTIONS]**.
    
    ![Rule Add Action](assets/rule-action-button.png){zoomable="yes"}
 

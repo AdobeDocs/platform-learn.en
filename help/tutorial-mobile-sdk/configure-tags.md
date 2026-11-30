@@ -62,7 +62,7 @@ In this lesson, you will:
 
     1. For the **[!UICONTROL Name]**, enter `Initial Build`.
     1. For the **[!UICONTROL Environment]**, select **[!UICONTROL Development (development)]**.
-    1. Select  ![Add button](https://spectrum.adobe.com/static/icons/workflow_18/Smock_AddCircle_18_N.svg) **[!UICONTROL Add All Changed Resources]**. 
+    1. Select  ![Add button](/help/assets/icons/AddCircle.svg) **[!UICONTROL Add All Changed Resources]**. 
     1. Select **[!UICONTROL Save and Build to Development]**. 
 
         ![Build the Library](assets/tags-save-library.png){zoomable="yes"}
@@ -89,7 +89,7 @@ In this lesson, you will:
 
     ![initial setup](assets/tags-starting.png){zoomable="yes"}
 
-1. Use the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) **[!UICONTROL Search]** field the find the **Identity** extension.
+1. Use the ![Search](/help/assets/icons/Search.svg) **[!UICONTROL Search]** field the find the **Identity** extension.
 
     1. Search for `Identity`.
 
@@ -101,18 +101,18 @@ In this lesson, you will:
 
     This extension does not require any further configuration.
 
-1. Use the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) **[!UICONTROL Search]** field to find and install the **AEP Assurance** extension.
+1. Use the ![Search](/help/assets/icons/Search.svg) **[!UICONTROL Search]** field to find and install the **AEP Assurance** extension.
     
    This extension does not require any further configuration.
 
-1. Use the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) **[!UICONTROL Search]** field to find and install the **Consent** extension. In the configuration screen:
+1. Use the ![Search](/help/assets/icons/Search.svg) **[!UICONTROL Search]** field to find and install the **Consent** extension. In the configuration screen:
 
     1. Select **[!UICONTROL Pending]**. In this tutorial, you manage consent further in the application. Learn more about the Consent extension in [the documentation](https://developer.adobe.com/client-sdks/documentation/consent-for-edge-network/).
     1. Select **[!UICONTROL Save to Library]**.
     
        ![consent settings](assets/tags-extension-consent.png){zoomable="yes"}
 
-1. Use the ![Search](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Search_18_N.svg) **[!UICONTROL Search]** field to find and install the **Adobe Experience Platform Edge Network** extension. 
+1. Use the ![Search](/help/assets/icons/Search.svg) **[!UICONTROL Search]** field to find and install the **Adobe Experience Platform Edge Network** extension. 
     
     1. In **[!UICONTROL Datastreams]** select the **[!UICONTROL Datastream]** that you created in the [previous step](create-datastream.md) for each of the environments, for example **[!DNL Luma Mobile App]**.
 
@@ -135,13 +135,13 @@ Tags provide you with instructions and code snippets to install the Adobe Experi
 
 1. Select **[!UICONTROL Environments]** from the left rail.
 
-1. Select the **[!UICONTROL Development]** install icon ![Box](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Box_18_N.svg) .
+1. Select the **[!UICONTROL Development]** install icon ![Box](/help/assets/icons/Box.svg) .
 
    ![environments home screen](assets/tags-environments.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Mobile Install Instructions]** dialog, select the **[!UICONTROL iOS]** tab.
 
-1. You can copy ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg) the instructions to set up your project using CocoaPods. CocoaPods are used to manage SDK versions and downloads. To learn more, please review the [CocoaPods documentation](https://cocoapods.org/).
+1. You can copy ![Copy](/help/assets/icons/Copy.svg) the instructions to set up your project using CocoaPods. CocoaPods are used to manage SDK versions and downloads. To learn more, please review the [CocoaPods documentation](https://cocoapods.org/).
  
    The [install instructions](https://developer.adobe.com/client-sdks/documentation/getting-started/get-the-sdk/) provide you a good starting point for implementation.
 
@@ -149,25 +149,25 @@ Tags provide you with instructions and code snippets to install the Adobe Experi
 
 1. Select the **[!UICONTROL Swift]** tab below **[!UICONTROL Add Initialization Code]**. This block of code shows how to import the required SDKs and register the extensions at launch. This import and registration is covered in more detail in [Install SDKs](install-sdks.md).
 
-1. Copy ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg) the **[!UICONTROL Environment File ID]** and store it in a place as you need it later. This unique ID points to your development environment. Each environment (Production, Staging, Development) does have its own unique ID value.
+1. Copy ![Copy]() the **[!UICONTROL Environment File ID]** and store it in a place as you need it later. This unique ID points to your development environment. Each environment (Production, Staging, Development) does have its own unique ID value.
 
    ![install instructions](assets/tags-install-instructions.png){zoomable="yes"}
 
 >[!TAB Android]
 
 1. Select **[!UICONTROL Environments]** from the left rail.
-1. Select the **[!UICONTROL Development]** install icon ![Box](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Box_18_N.svg) .
+1. Select the **[!UICONTROL Development]** install icon ![Box](/help/assets/icons/Box.svg) .
 
    ![environments home screen](assets/tags-environments.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Mobile Install Instructions]** dialog, select the **[!UICONTROL Android]** tab.
-1. You can copy ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg) the instructions to set up your project using Gradle. Gradle is used to manage SDK versions and downloads. To learn more, please review the [Gradle documentation](https://gradle.org/)
+1. You can copy ![Copy](/help/assets/icons/Copy.svg) the instructions to set up your project using Gradle. Gradle is used to manage SDK versions and downloads. To learn more, please review the [Gradle documentation](https://gradle.org/)
  
    The [install instructions](https://developer.adobe.com/client-sdks/documentation/getting-started/get-the-sdk/) provide you a good starting point for implementation.
 
 1. This block of code shows how to import the required SDKs and register the extensions at launch. This import and registration is covered in more detail in [Install SDKs](install-sdks.md).
 
-1. Copy ![Copy](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Copy_18_N.svg) the **[!UICONTROL Environment File ID]** and store it in a place as you need it later. This unique ID points to your development environment. Each environment (Production, Staging, Development) does have its own unique ID value.
+1. Copy ![Copy](/help/assets/icons/Copy.svg) the **[!UICONTROL Environment File ID]** and store it in a place as you need it later. This unique ID points to your development environment. Each environment (Production, Staging, Development) does have its own unique ID value.
 
    ![install instructions](assets/tags-install-instructions-android.png){zoomable="yes"}
 
