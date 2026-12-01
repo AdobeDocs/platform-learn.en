@@ -117,6 +117,7 @@ Campaigns
   + Audience Builder{#audience-builder}
     + [Introduction](audiences/audience-builder/introduction-to-audience-portal-and-composition.md)
     + [Upload audiences](audiences/audience-builder/upload-audiences.md)
+    + [Import account audiences](audiences/audience-builder/import-account-audiences.md)
     + [Audience rule builder overview](audiences/audience-builder/audience-rule-builder-overview.md)
     + [Create audiences](audiences/audience-builder/create-audiences.md)
     + [Use time constraints](audiences/audience-builder/time-constraints.md)
@@ -214,6 +215,7 @@ Campaigns
   + [Integrate with Google Customer Match](/help/platform/destinations/integrate-with-google-customer-match.md)
   + [Configure the Azure Blob destination](/help/platform/destinations/configure-the-azure-blob-destination.md)
   + [Configure the Marketo Engage destination](/help/platform/destinations/configure-the-marketo-destination.md)
+  + [Configure the ZoomInfo destination](/help/platform/destinations/configure-the-zoominfo-destination.md)
   + [Configure file-based cloud storage or email marketing destinations](/help/platform/destinations/configuring-file-based-cloud-storage-or-email-marketing-destinations.md)
   + [Configure a social destination](/help/platform/destinations/configure-a-social-destination.md)
   + [Activate through LiveRamp destinations](/help/platform/destinations/liveramp-destinations.md)
