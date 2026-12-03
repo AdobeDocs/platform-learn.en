@@ -1,6 +1,6 @@
 ---
 title: Create relational schemas for B2B records
-description: Learn how to model B2B data that doesn't fit standard entities, like product entitlements or account orders, by building custom objects with relational schemas in Real-Time CDP B2B Edition. This step-by-step tutorial covers setting a primary key and version descriptor, enabling segmentation, creating a many-to-one account relationship, ingesting data with change data capture, and using custom object attributes in Audience Builder to create account audiences.
+description: Learn how to model B2B data that doesn't fit standard entities by building custom objects with relational schemas in Real-Time CDP B2B Edition. 
 role: Developer
 level: Beginner, Intermediate
 doc-type: Feature Video
