@@ -138,12 +138,6 @@ Campaigns
     + [Create a federated audience](audiences/fac/create-a-federated-audience-composition.md)
     + [Use multi-entity targeting in AJO](audiences/fac/use-multi-entity-targeting-in-ajo.md)
     + [Subscribe to alerts](audiences/fac/subscribe-to-alerts.md)
-  + Segment Match{#segment-match}
-    + [Segment Match connection setup](/help/platform/audiences/segment-match/segment-match-connection-setup.md)
-    + [Segment Match data governance](/help/platform/audiences/segment-match/segment-match-data-governance.md)
-    + [Segment Match configuration flow](/help/platform/audiences/segment-match/segment-match-configuration-flow.md)
-    + [Segment Match pre-share insights](/help/platform/audiences/segment-match/segment-match-pre-share-insights.md)
-    + [Segment Matches receiving data](/help/platform/audiences/segment-match/segment-match-receiving-data.md)
   + Tutorials{#audience-tutorials}
     + [Evaluate an audience rule](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/tutorials/evaluate-a-segment){target="_blank"}
     + [Create a dataset to export data](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/tutorials/create-dataset-export-segment){target="_blank"}
