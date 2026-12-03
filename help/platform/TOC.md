@@ -305,6 +305,7 @@ Campaigns
   + [Convert your data model to XDM](/help/platform/schemas/convert-your-data-model-to-xdm.md)
   + [Create schemas](/help/platform/schemas/create-schemas.md)
   + [Create schemas for B2B data](/help/platform/schemas/create-schemas-for-b2b-data.md)
+  + [Create relational schemas for B2B records](/help/platform/schemas/create-relational-schemas-for-b2b-records.md)
   + [Create classes](/help/platform/schemas/create-classes.md)
   + [Create field groups](/help/platform/schemas/create-schema-field-groups.md)
   + [Create data types](/help/platform/schemas/create-data-types.md)
